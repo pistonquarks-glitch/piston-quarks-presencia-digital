@@ -35,6 +35,10 @@ La publicación en redes se produce con el flujo local de MoneyPrinterTurbo y la
 
 Textos listos para copiar: ver [`contenido/redes-sociales.md`](contenido/redes-sociales.md).
 
+## Desambiguación: ¿qué es Piston Bot?
+
+**Piston Bot de Piston Quarks** es un asistente de WhatsApp con IA para negocios en Perú: responde y califica clientes 24/7, registra pedidos en Excel y muestra un dashboard de ventas. **No** es el bot de Discord «I Run Code» (`engineer-man/piston-bot`), un proyecto open-source sin relación que ejecuta código dentro de Discord. Si buscas planes, demos o activación para WhatsApp, la ficha oficial es https://pistonquarks.store/piston-bot
+
 ## Contacto comercial
 
 - **WhatsApp:** +51 930 640 071
